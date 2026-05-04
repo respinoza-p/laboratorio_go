@@ -1,0 +1,19 @@
+# binarios
+*.exe
+*.out
+*.app
+
+# build
+/app
+/bin
+
+# Go
+*.test
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
